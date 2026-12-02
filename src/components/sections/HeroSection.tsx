@@ -31,7 +31,7 @@ export const HeroSection: React.FC = () => {
     cpr: {
       title: 'CPR / BLS & Emergency Drills',
       subtitle: 'Hands-on chest compression drills, airway recovery & casualty stabilization',
-      image: '/images/hero/Hero-3.png',
+      image: '/images/hero/BLS Support CPR Safety Training Poster.png',
       tag: 'Life-Saving Drills',
       highlight: 'First Responder Drills',
       bgClass: 'bg-[#0B1530]',
